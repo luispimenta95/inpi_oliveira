@@ -7,6 +7,8 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Log;
 use Exception;
 
+        // TODO: --- Next Step is create integration with Groq API ---
+
 class PesquisaController extends Controller
 {
     /**
@@ -26,6 +28,7 @@ class PesquisaController extends Controller
                 'details' => ['arquivo' => $file],
             ], 404);
         }
+
 
         try {
             Log::info("[PesquisaController] Enviando job de processamento do PDF para background: {$file}");
